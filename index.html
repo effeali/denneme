@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YARINKENT — İklime Dirençli Şehirler &amp; Kentsel Uyum Platformu</title>
+  <meta
+    name="description"
+    content="Sünger şehir altyapısı, kentsel ısı adası azaltımı, kıyı direnci ve doğa temelli çözümlerle geleceğin iklime dirençli şehirlerini tasarlıyoruz."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip Link -->
+  <a class="skip-link" href="#icerik">Ana içeriğe atla</a>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Yarınkent Ana Sayfa">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="32" height="32" rx="8" stroke="currentColor" stroke-width="2" />
+            <path d="M10 24C10 16.268 16.268 10 24 10H26V12C26 19.732 19.732 26 12 26H10V24Z" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-width="1.8" />
+            <path d="M10 26L22 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            <circle cx="24" cy="24" r="2.2" fill="#C8643B" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>YARINKENT</strong>
+          <small>İklim Uyum Kolektifi</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Ana Menü">
+        <a href="#icerik">İçerik</a>
+        <a href="#hakkimizda">Hakkımızda</a>
+        <a href="#projeler">Projeler</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#iletisim" class="btn btn-sm btn-primary">İş Birliği Başlat</a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Menüyü aç"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav aria-label="Mobil Menü">
+        <a href="#icerik" class="mobile-link">İçerik &amp; Rehber</a>
+        <a href="#hakkimizda" class="mobile-link">Hakkımızda</a>
+        <a href="#projeler" class="mobile-link">Projeler</a>
+        <a href="#iletisim" class="mobile-link">İletişim</a>
+        <a href="#iletisim" class="btn btn-primary mobile-cta">İş Birliği Başlat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            2030 KENTSEL İKLİM UYUM VİZYONU
+          </div>
+          <h1>
+            İklim Krizine Karşı <em>Dirençli</em>, Yaşayan Şehirler Tasarlıyoruz.
+          </h1>
+          <p class="hero-lead">
+            Ani yağışları emen sünger mahallelerden, kentsel ısı adalarını serinleten
+            yeşil koridorlara kadar; şehirleri aşırı hava olaylarına karşı doğa temelli
+            ve veri odaklı altyapıyla güçlendiriyoruz.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#projeler" class="btn btn-primary">Projeleri İncele</a>
+            <a href="#icerik" class="btn btn-outline">İklim Rehberini Keşfet</a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <span class="mono-num">-4.2°C</span>
+              <span>Mikroklima serinleme</span>
+            </div>
+            <div class="highlight-divider" aria-hidden="true"></div>
+            <div class="highlight-item">
+              <span class="mono-num">%78</span>
+              <span>Yağmur suyu tutumu</span>
+            </div>
+            <div class="highlight-divider" aria-hidden="true"></div>
+            <div class="highlight-item">
+              <span class="mono-num">24+</span>
+              <span>Pilot kent &amp; mahalle</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-frame">
+            <img
+              src="assets/hero-city.jpg"
+              alt="Yeşil çatıları, gölgeli ahşap pergolaları ve yağmur bahçeleriyle modern iklime dirençli şehir mahallesi"
+              width="1200"
+              height="900"
+            />
+            <figcaption class="hero-telemetry">
+              <div class="telemetry-header">
+                <span class="telemetry-tag">CANLI MODEL ÖZETİ</span>
+                <span class="mono-coords">38.42° N · 27.14° E</span>
+              </div>
+              <p>
+                Geçirgen yüzey + yerel gölgeleme entegrasyonu, yoğun kentsel dokuda
+                yüzey akışını <strong>%64</strong> oranında azaltır.
+              </p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Domain Ribbon -->
+      <div class="domain-ribbon">
+        <div class="container ribbon-inner">
+          <span>Sünger Şehir Altyapısı</span>
+          <span class="dot" aria-hidden="true">·</span>
+          <span>Kentsel Isı Adası Azaltımı</span>
+          <span class="dot" aria-hidden="true">·</span>
+          <span>Kıyı Ekosistem Restorasyonu</span>
+          <span class="dot" aria-hidden="true">·</span>
+          <span>Dağıtık Mikro Şebekeler</span>
+          <span class="dot" aria-hidden="true">·</span>
+          <span>Katılımcı İklim Yönetişimi</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: İçerik (Content, Pillars, Simulator & Publications) -->
+    <section class="section section-content" id="icerik">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">01 / İÇERİK &amp; BİLGİ MERKEZİ</span>
+            <h2>İklime Dirençli Şehirlerin Dört Temel Taşı</h2>
+          </div>
+          <p class="section-desc">
+            Kentlerin kuraklık, aşırı sıcaklık, ani sel ve kıyı taşkınları karşısında
+            yalnızca hayatta kalmasını değil, yaşam kalitesini artırmasını sağlayan temel
+            stratejiler.
+          </p>
+        </div>
+
+        <!-- Interactive Pillars Tabs -->
+        <div class="pillars-panel">
+          <div class="pillar-tabs" role="tablist" aria-label="Dirençlilik Stratejileri">
+            <button
+              class="pillar-tab is-active"
+              role="tab"
+              aria-selected="true"
+              data-pillar="sponge"
+              type="button"
+            >
+              <span class="tab-index">01</span>
+              <span>Sünger Şehir &amp; Su</span>
+            </button>
+            <button
+              class="pillar-tab"
+              role="tab"
+              aria-selected="false"
+              data-pillar="cooling"
+              type="button"
+            >
+              <span class="tab-index">02</span>
+              <span>Isı Adası &amp; Soğutma</span>
+            </button>
+            <button
+              class="pillar-tab"
+              role="tab"
+              aria-selected="false"
+              data-pillar="coastal"
+              type="button"
+            >
+              <span class="tab-index">03</span>
+              <span>Kıyı &amp; Doğa Direnci</span>
+            </button>
+            <button
+              class="pillar-tab"
+              role="tab"
+              aria-selected="false"
+              data-pillar="energy"
+              type="button"
+            >
+              <span class="tab-index">04</span>
+              <span>Mikro Şebeke &amp; Veri</span>
+            </button>
+          </div>
+
+          <div class="pillar-detail" id="pillarDetail">
+            <!-- Populated/updated dynamically by script.js, with initial content for no-JS fallback -->
+            <div class="pillar-detail-copy">
+              <span class="badge-soft">HİDROLOJİK UYUM</span>
+              <h3>Sünger Şehir ve Yağmur Suyu Yönetimi</h3>
+              <p>
+                Beton ve asfaltın suyu kanalizasyona iten yaklaşımı yerine; suyu düştüğü
+                yerde yavaşlatan, süzen ve yeraltı su kaynaklarına geri kazandıran bir
+                kentsel metabolizma kuruyoruz.
+              </p>
+              <ul class="pillar-bullets">
+                <li><strong>Biyolojik Hendekler (Bioswales):</strong> Yol kenarlarında taşkın suyunu filtreleyen bitkilendirilmiş kanallar.</li>
+                <li><strong>Geçirgen Kaldırımlar:</strong> Yağmur suyunu doğrudan toprağa sızdıran gözenekli taş ve mineral kaplamalar.</li>
+                <li><strong>Yağmur Sarnıçları:</strong> Kurak yaz aylarında park sulaması için depolanan arıtılmış yağmur suyu.</li>
+              </ul>
+            </div>
+            <div class="pillar-metrics-box">
+              <div class="metric-tile">
+                <span class="metric-value">%60–80</span>
+                <span class="metric-label">Yüzeysel akış yükünde azalma</span>
+              </div>
+              <div class="metric-tile">
+                <span class="metric-value">3.2x</span>
+                <span class="metric-label">Yeraltı akifer besleme hızı</span>
+              </div>
+              <div class="metric-tile">
+                <span class="metric-value">%45</span>
+                <span class="metric-label">Yaz dönemi şebeke suyu tasarrufu</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Urban Resilience Impact Simulator -->
+        <div class="simulator-card">
+          <div class="simulator-info">
+            <span class="section-kicker">İNTERAKTİF MODELLEME ARACI</span>
+            <h3>Mahalle Ölçeğinde Dirençlilik Etki Hesaplayıcısı</h3>
+            <p>
+              Örnek bir 10 hektarlık kentsel mahallede uygulanacak doğa temelli müdahale
+              oranlarını kaydırıcılarla değiştirerek beklenen iklim uyum kazanımlarını
+              anlık gözlemleyin.
+            </p>
+
+            <div class="slider-group">
+              <div class="slider-item">
+                <div class="slider-label-row">
+                  <label for="sliderGreenRoof">Yeşil Çatı &amp; Yağmur Bahçesi Oranı</label>
+                  <output id="valGreenRoof" class="mono-num">%35</output>
+                </div>
+                <input type="range" id="sliderGreenRoof" min="5" max="80" value="35" />
+              </div>
+
+              <div class="slider-item">
+                <div class="slider-label-row">
+                  <label for="sliderPermeable">Geçirgen Zemin Dönüşümü</label>
+                  <output id="valPermeable" class="mono-num">%40</output>
+                </div>
+                <input type="range" id="sliderPermeable" min="5" max="85" value="40" />
+              </div>
+
+              <div class="slider-item">
+                <div class="slider-label-row">
+                  <label for="sliderCanopy">Kentsel Ağaç Taç Örtüsü Artışı</label>
+                  <output id="valCanopy" class="mono-num">%30</output>
+                </div>
+                <input type="range" id="sliderCanopy" min="5" max="70" value="30" />
+              </div>
+            </div>
+          </div>
+
+          <div class="simulator-results" aria-live="polite">
+            <div class="sim-result-header">
+              <span>10 Hektarlık Mahalle Simülasyonu</span>
+              <span class="status-pill" id="simResilienceGrade">Yüksek Uyum</span>
+            </div>
+            <div class="sim-metrics-grid">
+              <div class="sim-metric">
+                <span class="sim-label">Yüzey Sıcaklığı Düşüşü</span>
+                <strong class="sim-value" id="outTempDrop">-2.9°C</strong>
+                <div class="sim-bar"><span id="barTemp" style="width: 58%"></span></div>
+              </div>
+              <div class="sim-metric">
+                <span class="sim-label">Yıllık Tutulan Yağmur Suyu</span>
+                <strong class="sim-value" id="outWaterSaved">42.500 m³</strong>
+                <div class="sim-bar"><span id="barWater" style="width: 62%"></span></div>
+              </div>
+              <div class="sim-metric">
+                <span class="sim-label">Taşkın Pik Debisi Azaltımı</span>
+                <strong class="sim-value" id="outFloodCut">%48</strong>
+                <div class="sim-bar"><span id="barFlood" style="width: 48%"></span></div>
+              </div>
+              <div class="sim-metric">
+                <span class="sim-label">Yıllık Karbon Yutağı</span>
+                <strong class="sim-value" id="outCarbon">118 ton CO₂</strong>
+                <div class="sim-bar"><span id="barCarbon" style="width: 52%"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial Articles / İçerik Rehberleri -->
+        <div class="articles-block">
+          <div class="subhead-row">
+            <h3>Öne Çıkan İklim Rehberleri ve Araştırmalar</h3>
+            <span class="subhead-note">Detayları okumak için kartlara tıklayın</span>
+          </div>
+
+          <div class="articles-grid">
+            <article class="article-card" data-article-id="sponge-guide">
+              <div class="article-meta">
+                <span>SU YÖNETİMİ</span>
+                <span>6 dk okuma</span>
+              </div>
+              <h4>Asfalttan Süngere: Türk Şehirlerinde Taşkın Önleyici Tasarım İlkeleri</h4>
+              <p>
+                Kısa sürede düşen şiddetli yağışların altyapıyı kilitlemesini önlemek için
+                sokak kesitleri nasıl yeniden tasarlanmalı?
+              </p>
+              <button type="button" class="text-link read-article-btn" data-article-id="sponge-guide">
+                Rehberi Oku &rarr;
+              </button>
+            </article>
+
+            <article class="article-card" data-article-id="heat-action">
+              <div class="article-meta">
+                <span>MİKROKLİMA</span>
+                <span>5 dk okuma</span>
+              </div>
+              <h4>45°C Yazlara Hazırlık: Mahalle Ölçeğinde Isı Adası Eylem Planı</h4>
+              <p>
+                Uydu termal haritalarından gölgeleme koridorlarına; savunmasız grupları
+                aşırı sıcaklardan koruyan pratik adımlar.
+              </p>
+              <button type="button" class="text-link read-article-btn" data-article-id="heat-action">
+                Rehberi Oku &rarr;
+              </button>
+            </article>
+
+            <article class="article-card" data-article-id="climate-finance">
+              <div class="article-meta">
+                <span>YÖNETİŞİM</span>
+                <span>7 dk okuma</span>
+              </div>
+              <h4>Yerel Yönetimler İçin Yeşil Dönüşüm ve İklim Finansmanı Rehberi</h4>
+              <p>
+                Belediyelerin sürdürülebilir kentsel uyum projeleri için uluslararası hibe
+                ve yeşil tahvil mekanizmalarına erişim yolları.
+              </p>
+              <button type="button" class="text-link read-article-btn" data-article-id="climate-finance">
+                Rehberi Oku &rarr;
+              </button>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Hakkımızda (About Us) -->
+    <section class="section section-about" id="hakkimizda">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-story">
+            <span class="section-kicker">02 / HAKKIMIZDA</span>
+            <h2>Bilimi, Doğayı ve Kentsel Tasarımı Aynı Masada Buluşturuyoruz.</h2>
+            <p class="about-lead">
+              <strong>YARINKENT</strong>, şehir plancıları, hidroloji mühendisleri,
+              iklim veri bilimcileri ve peyzaj mimarlarından oluşan disiplinlerarası bir
+              kentsel iklim uyum kolektifidir.
+            </p>
+            <p>
+              2021 yılından bu yana Anadolu ve Akdeniz havzasındaki kentlerin artan
+              sıcaklık dalgaları, ani seller ve kuraklık baskısına karşı yalnızca "dayanıklı"
+              değil, aynı zamanda daha adil, yeşil ve nefes alan yaşam alanlarına
+              dönüşmesi için çalışıyoruz.
+            </p>
+            <p>
+              Her projemizde yüksek maliyetli ve kırılgan beton çözümler yerine; yerel
+              iklim verisiyle desteklenen, bakımı kolay ve mahalle kültürünü güçlendiren
+              doğa temelli sistemler geliştiriyoruz.
+            </p>
+          </div>
+
+          <div class="about-principles">
+            <div class="principle-card">
+              <span class="principle-num">01</span>
+              <div>
+                <h3>Veri &amp; İklim Modellemesi</h3>
+                <p>
+                  Termal uydu görüntüleri, yağış senaryoları ve topografik analizlerle
+                  kentin en kırılgan sokaklarını haritalıyoruz.
+                </p>
+              </div>
+            </div>
+            <div class="principle-card">
+              <span class="principle-num">02</span>
+              <div>
+                <h3>Doğa Temelli Mühendislik</h3>
+                <p>
+                  Gri altyapıyı yerel bitki örtüsü, geçirgen malzemeler ve ekolojik su
+                  döngüleriyle bütünleştirerek maliyeti düşürüyoruz.
+                </p>
+              </div>
+            </div>
+            <div class="principle-card">
+              <span class="principle-num">03</span>
+              <div>
+                <h3>Katılımcı Ortak Üretim</h3>
+                <p>
+                  Belediyeler, üniversiteler ve mahalle sakinleriyle atölyeler kurarak
+                  kalıcı ve sahiplenilen dönüşümler yaratıyoruz.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Impact Numbers -->
+        <div class="impact-strip" id="impactStrip">
+          <div class="impact-stat">
+            <span class="impact-num" data-target="24" data-suffix="+">24+</span>
+            <span class="impact-label">Belediye &amp; Pilot Mahalle İş Birliği</span>
+          </div>
+          <div class="impact-stat">
+            <span class="impact-num" data-target="185" data-suffix=" bin m²">185 bin m²</span>
+            <span class="impact-label">Geçirgen Yüzeye Dönüştürülen Alan</span>
+          </div>
+          <div class="impact-stat">
+            <span class="impact-num" data-target="42" data-suffix="%">%42</span>
+            <span class="impact-label">Ortalama Taşkın Pik Debisi Düşüşü</span>
+          </div>
+          <div class="impact-stat">
+            <span class="impact-num" data-target="140" data-suffix="+">140+</span>
+            <span class="impact-label">Uzman, Akademisyen &amp; Saha Gönüllüsü</span>
+          </div>
+        </div>
+
+        <!-- Multidisciplinary Team -->
+        <div class="team-block">
+          <div class="subhead-row">
+            <h3>Çekirdek Uzman Ekibimiz</h3>
+            <span class="subhead-note">Farklı disiplinlerden ortak akıl</span>
+          </div>
+          <div class="team-grid">
+            <div class="team-card">
+              <div class="avatar-badge">EK</div>
+              <h4>Dr. Elif Karahan</h4>
+              <span class="team-role">Kurucu &amp; Baş Şehir Plancısı</span>
+              <p>Kentsel dönüşümde iklim adaleti ve yerel yönetişim modelleri üzerine 14 yıllık saha deneyimi.</p>
+            </div>
+            <div class="team-card">
+              <div class="avatar-badge">MD</div>
+              <h4>Mert Demirci</h4>
+              <span class="team-role">Hidroloji &amp; Sünger Şehir Lideri</span>
+              <p>Taşkın modelleme, yağmur bahçeleri ve kentsel su döngüsü mühendisliği uzmanı.</p>
+            </div>
+            <div class="team-card">
+              <div class="avatar-badge">SA</div>
+              <h4>Selin Aksoy</h4>
+              <span class="team-role">Peyzaj Ekolojisi Direktörü</span>
+              <p>Kurakçıl yerel flora seçimi, gölgeleme koridorları ve kıyı sulak alan restorasyonu lideri.</p>
+            </div>
+            <div class="team-card">
+              <div class="avatar-badge">CY</div>
+              <h4>Caner Yılmaz</h4>
+              <span class="team-role">İklim Verisi &amp; Enerji Mimarı</span>
+              <p>CBS tabanlı ısı adası haritalama ve mahalle ölçekli yenilenebilir mikro şebeke tasarımcısı.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Projeler (Projects Showcase) -->
+    <section class="section section-projects" id="projeler">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">03 / PROJELER</span>
+            <h2>Uygulanan ve Tasarlanan Kentsel Dönüşüm Projeleri</h2>
+          </div>
+          <p class="section-desc">
+            Türkiye’nin farklı iklim kuşaklarında hayata geçirilen pilot uygulamalar ve
+            ölçülen çevresel etki sonuçları.
+          </p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="project-filters" role="group" aria-label="Proje Kategorileri">
+          <button type="button" class="filter-btn is-active" data-filter="all">Tümü (5)</button>
+          <button type="button" class="filter-btn" data-filter="sponge">Sünger Şehir</button>
+          <button type="button" class="filter-btn" data-filter="cooling">Isı Adası &amp; Soğutma</button>
+          <button type="button" class="filter-btn" data-filter="coastal">Kıyı Direnci</button>
+          <button type="button" class="filter-btn" data-filter="energy">Enerji &amp; Veri</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1 -->
+          <article class="project-card" data-category="sponge" data-project-id="bostanli">
+            <div class="project-media">
+              <img
+                src="assets/project-sponge.jpg"
+                alt="İzmir Bostanlı Sünger Parkı ve Yağmur Bahçeleri"
+                loading="lazy"
+              />
+              <span class="project-tag">Sünger Şehir</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>İzmir · Karşıyaka</span>
+                <span>2025</span>
+              </div>
+              <h3>Bostanlı Sünger Parkı ve Yağmur Bahçeleri</h3>
+              <p>
+                Yoğun konut dokusu içindeki atıl beton otopark alanının, yılda 84.000 m³
+                yağmur suyunu süzen kademeli bir taşkın parkına dönüştürülmesi.
+              </p>
+              <div class="project-stats">
+                <span><strong>12.4 ha</strong> alan</span>
+                <span><strong>-68%</strong> taşkın yükü</span>
+              </div>
+              <button type="button" class="btn-card-detail" data-project-id="bostanli">
+                Teknik Detayları Gör &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card" data-category="cooling" data-project-id="seyhan">
+            <div class="project-media">
+              <img
+                src="assets/project-cooling.jpg"
+                alt="Adana Seyhan Kentsel Serinlik Koridoru"
+                loading="lazy"
+              />
+              <span class="project-tag">Isı Adası &amp; Soğutma</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Adana · Seyhan</span>
+                <span>2025</span>
+              </div>
+              <h3>Seyhan Biyoklimatik Serinlik Koridoru</h3>
+              <p>
+                4.8 km boyunca uzanan kesintisiz ağaç taç örtüsü, açık renkli yansıtıcı
+                zemin ve buharlaşmalı serinleme duraklarıyla sıcak dalgalarına karşı koruma.
+              </p>
+              <div class="project-stats">
+                <span><strong>4.8 km</strong> aks</span>
+                <span><strong>-3.8°C</strong> pik düşüş</span>
+              </div>
+              <button type="button" class="btn-card-detail" data-project-id="seyhan">
+                Teknik Detayları Gör &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card" data-category="coastal" data-project-id="mezitli">
+            <div class="project-media">
+              <img
+                src="assets/project-coastal.jpg"
+                alt="Mersin Mezitli Yaşayan Kıyı Terasları"
+                loading="lazy"
+              />
+              <span class="project-tag">Kıyı Direnci</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Mersin · Mezitli</span>
+                <span>2024</span>
+              </div>
+              <h3>Mezitli Yaşayan Kıyı Terasları</h3>
+              <p>
+                Sert kıyı tahkimatı yerine tuza dayanıklı sulak alan bitkileri ve
+                kademeli taş teraslarla fırtına dalgalarını sönümleyen kıyı parkı.
+              </p>
+              <div class="project-stats">
+                <span><strong>3.2 km</strong> kıyı</span>
+                <span><strong>+140</strong> yerel tür</span>
+              </div>
+              <button type="button" class="btn-card-detail" data-project-id="mezitli">
+                Teknik Detayları Gör &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 4 (Custom Architectural Schematic SVG) -->
+          <article class="project-card" data-category="energy" data-project-id="odunpazari">
+            <div class="project-media project-media-svg">
+              <svg viewBox="0 0 480 300" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Mikro Şebeke Mimarisi Diyagramı">
+                <rect width="480" height="300" fill="#132A24" />
+                <g opacity="0.14" stroke="#EAE6DC" stroke-width="1">
+                  <path d="M0 60H480M0 120H480M0 180H480M0 240H480" />
+                  <path d="M80 0V300M160 0V300M240 0V300M320 0V300M400 0V300" />
+                </g>
+                <!-- Sun & Solar Roofs -->
+                <circle cx="390" cy="68" r="28" fill="#E89E5D" fill-opacity="0.22" stroke="#E89E5D" stroke-width="1.5" />
+                <circle cx="390" cy="68" r="14" fill="#E89E5D" />
+                <!-- Houses -->
+                <path d="M70 195L125 150L180 195V250H70V195Z" fill="#1D3E35" stroke="#8FB89B" stroke-width="2" />
+                <path d="M75 190L125 150L155 174" stroke="#E89E5D" stroke-width="4" stroke-linecap="round" />
+                <path d="M195 195L245 155L295 195V250H195V195Z" fill="#1D3E35" stroke="#8FB89B" stroke-width="2" />
+                <path d="M200 190L245 155L272 177" stroke="#E89E5D" stroke-width="4" stroke-linecap="round" />
+                <!-- Battery Hub -->
+                <rect x="330" y="168" width="84" height="82" rx="8" fill="#234B40" stroke="#C8643B" stroke-width="2" />
+                <rect x="348" y="190" width="48" height="36" rx="4" fill="#132A24" stroke="#8FB89B" stroke-width="1.5" />
+                <path d="M374 196L366 209H374L370 220L380 206H372L374 196Z" fill="#E89E5D" />
+                <!-- Microgrid Connections -->
+                <path d="M125 250V268H372V250" stroke="#8FB89B" stroke-width="2" stroke-dasharray="5 5" />
+                <path d="M245 250V268" stroke="#8FB89B" stroke-width="2" />
+                <circle cx="125" cy="268" r="4" fill="#E89E5D" />
+                <circle cx="245" cy="268" r="4" fill="#E89E5D" />
+                <circle cx="372" cy="268" r="4" fill="#C8643B" />
+                <text x="30" y="38" fill="#EAE6DC" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5">MİKRO ŞEBEKE ŞEMASI // ADA MODU</text>
+              </svg>
+              <span class="project-tag">Enerji &amp; Veri</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>Eskişehir · Odunpazarı</span>
+                <span>2024</span>
+              </div>
+              <h3>Odunpazarı Güneş Mahallesi &amp; Mikro Şebeke</h3>
+              <p>
+                420 hanenin çatı güneş panellerini ortak mahalle bataryasına bağlayan,
+                şebeke kesintilerinde kritik sağlık ve soğutma noktalarını besleyen sistem.
+              </p>
+              <div class="project-stats">
+                <span><strong>1.8 MWp</strong> kurulu güç</span>
+                <span><strong>72 saat</strong> enerji özerkliği</span>
+              </div>
+              <button type="button" class="btn-card-detail" data-project-id="odunpazari">
+                Teknik Detayları Gör &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 5 (Custom Architectural Cross-Section SVG) -->
+          <article class="project-card" data-category="sponge" data-project-id="kadikoy">
+            <div class="project-media project-media-svg">
+              <svg viewBox="0 0 480 300" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Geçirgen Sokak Kesit Diyagramı">
+                <rect width="480" height="300" fill="#EAE6DC" />
+                <!-- Sky & Rain -->
+                <path d="M85 48L78 66M135 42L128 60M195 52L188 70M275 44L268 62M345 50L338 68" stroke="#4F775C" stroke-width="2" stroke-linecap="round" opacity="0.65" />
+                <!-- Cross section layers -->
+                <rect x="0" y="182" width="480" height="24" fill="#C8C1B2" />
+                <rect x="0" y="206" width="480" height="34" fill="#9D9483" />
+                <rect x="0" y="240" width="480" height="60" fill="#5E5649" />
+                <!-- Bioswale Basin -->
+                <path d="M145 182C165 182 175 214 240 214C305 214 315 182 335 182" fill="#4F775C" fill-opacity="0.28" stroke="#132A24" stroke-width="2" />
+                <!-- Tree & Native Plants -->
+                <path d="M240 205V115" stroke="#132A24" stroke-width="4" stroke-linecap="round" />
+                <circle cx="240" cy="100" r="34" fill="#4F775C" fill-opacity="0.85" />
+                <circle cx="218" cy="112" r="22" fill="#3A5D46" fill-opacity="0.8" />
+                <circle cx="264" cy="112" r="20" fill="#6D9479" fill-opacity="0.8" />
+                <!-- Permeable pavers -->
+                <g fill="#132A24" opacity="0.75">
+                  <rect x="28" y="176" width="24" height="6" rx="1" />
+                  <rect x="58" y="176" width="24" height="6" rx="1" />
+                  <rect x="88" y="176" width="24" height="6" rx="1" />
+                  <rect x="368" y="176" width="24" height="6" rx="1" />
+                  <rect x="398" y="176" width="24" height="6" rx="1" />
+                  <rect x="428" y="176" width="24" height="6" rx="1" />
+                </g>
+                <!-- Water infiltration arrows -->
+                <path d="M48 188V228M100 188V228M380 188V228M430 188V228" stroke="#2D6A7B" stroke-width="2" stroke-dasharray="3 3" />
+                <text x="26" y="34" fill="#132A24" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.4">SOKAK KESİTİ // GEÇİRGEN KATMAN</text>
+              </svg>
+              <span class="project-tag">Sünger Şehir</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>İstanbul · Kadıköy</span>
+                <span>2025</span>
+              </div>
+              <h3>Kadıköy Geçirgen Sokak ve Yağmur Çukuru Ağı</h3>
+              <p>
+                18 yoğun ara sokakta kaldırım genişletmeleri, geçirgen bazalt parke ve
+                kök dostu yağmur ağacı çukurlarıyla yüzeysel taşkının önlenmesi.
+              </p>
+              <div class="project-stats">
+                <span><strong>18</strong> sokak</span>
+                <span><strong>%54</strong> daha az göllenme</span>
+              </div>
+              <button type="button" class="btn-card-detail" data-project-id="kadikoy">
+                Teknik Detayları Gör &rarr;
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: İletişim (Contact & Collaboration) -->
+    <section class="section section-contact" id="iletisim">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info">
+            <span class="section-kicker">04 / İLETİŞİM</span>
+            <h2>Şehriniz İçin İklim Uyum Yolculuğunu Başlatalım.</h2>
+            <p class="contact-lead">
+              Belediyeniz, kampüsünüz veya mahalleniz için dirençlilik analizi, pilot
+              proje tasarımı ya da eğitim atölyesi talep etmek için bize ulaşın.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-item">
+                <span class="contact-label">MERKEZ STÜDYO</span>
+                <strong>Moda Caddesi No: 142, Kat 3<br />Kadıköy, 34710 İstanbul</strong>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">DOĞRUDAN İLETİŞİM</span>
+                <strong>
+                  <a href="mailto:iletisim@yarinkent.org">iletisim@yarinkent.org</a><br />
+                  <span>+90 (216) 555 01 48</span>
+                </strong>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">ÇALIŞMA SAATLERİ</span>
+                <strong>Pazartesi – Cuma · 09:00 – 18:00</strong>
+              </div>
+            </div>
+
+            <!-- FAQ Accordion -->
+            <div class="faq-block">
+              <h3>Sık Sorulan Sorular</h3>
+              <div class="faq-list">
+                <details class="faq-item" open>
+                  <summary>Belediyeler ve kamu kurumlarıyla nasıl çalışıyorsunuz?</summary>
+                  <p>
+                    Öncelikle mevcut yağış, sıcaklık ve arazi verileriyle bir kırılganlık
+                    haritası çıkarıyor; ardından yerel teknik ekiplerle birlikte pilot
+                    mahalle ölçeğinde uygulanabilir proje dosyaları hazırlıyoruz.
+                  </p>
+                </details>
+                <details class="faq-item">
+                  <summary>Bir pilot mahalle analizi ne kadar sürer?</summary>
+                  <p>
+                    Mahallenin büyüklüğüne göre veri toplama, termal/hidrolojik modelleme
+                    ve tasarım önerilerinin sunulması ortalama 6 ila 10 hafta sürer.
+                  </p>
+                </details>
+                <details class="faq-item">
+                  <summary>Sivil toplum veya bireysel uzman olarak katkı sunabilir miyim?</summary>
+                  <p>
+                    Evet. Açık veri haritalama çalışmalarımıza ve yerel mahalle atölyelerimize
+                    form üzerinden "Mahalle İnisiyatifi" seçeneğiyle katılabilirsiniz.
+                  </p>
+                </details>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap">
+            <form class="contact-form" id="contactForm" novalidate>
+              <h3>İletişim &amp; Proje Talep Formu</h3>
+              <p class="form-sub">Formu doldurun, uzman ekibimiz 48 saat içinde size dönüş yapsın.</p>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="fullName">Adınız Soyadınız *</label>
+                  <input
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    placeholder="Örn. Deniz Arslan"
+                    required
+                  />
+                  <small class="field-error" id="errFullName"></small>
+                </div>
+                <div class="field">
+                  <label for="organization">Kurum / Belediye (Opsiyonel)</label>
+                  <input
+                    type="text"
+                    id="organization"
+                    name="organization"
+                    placeholder="Örn. Kadıköy Belediyesi"
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="email">E-posta Adresiniz *</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="ornek@kurum.org"
+                    required
+                  />
+                  <small class="field-error" id="errEmail"></small>
+                </div>
+                <div class="field">
+                  <label for="topic">Konu / İş Birliği Türü *</label>
+                  <select id="topic" name="topic" required>
+                    <option value="">Seçiniz...</option>
+                    <option value="Belediye & Kamu Projesi">Belediye &amp; Kamu Projesi</option>
+                    <option value="Akademik / Veri Ortaklığı">Akademik / Veri Ortaklığı</option>
+                    <option value="Mahalle İnisiyatifi">Mahalle İnisiyatifi &amp; Gönüllülük</option>
+                    <option value="Basın & Etkinlik">Basın, Seminer &amp; Etkinlik</option>
+                  </select>
+                  <small class="field-error" id="errTopic"></small>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="message">Projeniz veya Talebiniz Hakkında *</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="Çalışmak istediğiniz şehir/mahalle ve hedeflerinizden kısaca bahsedin..."
+                  required
+                ></textarea>
+                <small class="field-error" id="errMessage"></small>
+              </div>
+
+              <label class="checkbox-field">
+                <input type="checkbox" id="consent" required />
+                <span>İletişim talebimin değerlendirilmesi için bilgilerimin işlenmesini onaylıyorum.</span>
+              </label>
+              <small class="field-error" id="errConsent"></small>
+
+              <button type="submit" class="btn btn-primary btn-full">Mesajı Gönder</button>
+
+              <div class="form-feedback" id="formFeedback" hidden role="status"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand brand-light">
+          <span class="brand-text">
+            <strong>YARINKENT</strong>
+            <small>İklime Dirençli Şehirler Platformu</small>
+          </span>
+        </a>
+        <p>
+          Doğa temelli kentsel çözümlerle şehirlerin iklim krizine uyum kapasitesini
+          artıran bağımsız araştırma ve uygulama kolektifi.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Bölümler</h4>
+        <ul>
+          <li><a href="#icerik">İçerik &amp; Rehberler</a></li>
+          <li><a href="#hakkimizda">Hakkımızda</a></li>
+          <li><a href="#projeler">Projeler</a></li>
+          <li><a href="#iletisim">İletişim</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Aylık İklim Bülteni</h4>
+        <p>Yeni kentsel uyum raporları ve pilot proje verilerini e-postanıza alın.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <label for="newsletterEmail" class="sr-only">E-posta adresi</label>
+          <input
+            type="email"
+            id="newsletterEmail"
+            placeholder="E-posta adresiniz"
+            required
+          />
+          <button type="submit" class="btn btn-accent">Abone Ol</button>
+        </form>
+        <p class="newsletter-msg" id="newsletterMsg" hidden></p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 YARINKENT İklim Uyum Kolektifi. Tüm hakları saklıdır.</span>
+      <span>Sürdürülebilir Kentler &amp; Açık Bilgi İnisiyatifi</span>
+    </div>
+  </footer>
+
+  <!-- Shared Modal for Articles & Project Details -->
+  <div class="modal-backdrop" id="detailModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Pencereyi kapat">&times;</button>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
